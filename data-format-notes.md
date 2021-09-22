@@ -31,12 +31,12 @@ Note that specific conditions (i.e. "7% increased burning damage") could logical
 
 *These do not apply to mesmer illusions unless specifically keyed, in which case they only apply to illusions (duplicate them if they do both).*
 
-Example ingame tooltip texts:
-10% Damage, 10% Condition Damage
-+7% Strike Damage vs. Dredge; +3% Strike Damage
-+4% Condition Damage
-+7% Damage to chilled foes
-Damage Reduced: 10%
+Example ingame tooltip texts:  
+10% Damage, 10% Condition Damage  
++7% Strike Damage vs. Dredge; +3% Strike Damage  
++4% Condition Damage  
++7% Damage to chilled foes  
+Damage Reduced: 10%  
 
 # Attributes
 
@@ -78,9 +78,9 @@ These require a converted/flat vs unconverted/buff key. Not sure the best wordin
 
 Random note: precision buffs should be warned about in conditional buffs, as they'll give inaccurate optimal results with non-0-or-100% uptimes. (This is actually true of any buff, but crit chance actually matters.)
 
-Example ingame tooltip texts:
-Precision: +80
-+50 Condition Damage
+Example ingame tooltip texts:  
+Precision: +80  
++50 Condition Damage  
 
 ### Percent
 
@@ -105,14 +105,14 @@ I do not know of any modifer that is quoted as a percentage that can be converte
 
 Random note: critical chance and condition duration buffs should be warned about in conditional buffs, as they'll give inaccurate optimal results with non-0-or-100% uptimes. (This is actually true of any buff, but crit chance actually matters.)
 
-Example ingame tooltip texts:
-+20% Burn Duration
-+10% Outgoing Healing
-Critical Chance Increase: 7%
-+10% Maximum Health
-+10% Healing effectiveness to other allies
-Gain a charge that grants 0.5% outgoing healing effectiveness toward other allies each time you kill a foe.
-Might applied to you grants more power.
+Example ingame tooltip texts:  
++20% Burn Duration  
++10% Outgoing Healing  
+Critical Chance Increase: 7%  
++10% Maximum Health  
++10% Healing effectiveness to other allies  
+Gain a charge that grants 0.5% outgoing healing effectiveness toward other allies each time you kill a foe.  
+Might applied to you grants more power.  
 
 # Conversion
 
@@ -136,10 +136,10 @@ Also, I feel like "to - from - percent" is the clearest order, again simulating 
 
 Bountiful maintenence oil is an instance of this which outputs a percent multiplier instead fo a stat; I am fine special casing this.
 
-Example ingame tooltip texts:
-Gain Condition Damage Based on a Percentage of Power: 10%
-Gain Power Equal to 3% of Your Precision / Gain Power Equal to 6% of Your Ferocity
-'convert 7% of your power into expertise.'
+Example ingame tooltip texts:  
+Gain Condition Damage Based on a Percentage of Power: 10%  
+Gain Power Equal to 3% of Your Precision / Gain Power Equal to 6% of Your Ferocity  
+'convert 7% of your power into expertise.'  
 
 # Effect
 
@@ -167,10 +167,10 @@ You can use more than one of these together (geomancy has a power effect and a b
 
 For full meme, implement LOTP as a (group) DPS buff that assumes you give OWP to a competent party, lul
 
-Example ingame tooltip texts:
-Damage nearby foes and chill them for 2 seconds when you swap to this weapon while in combat.
-Inflict bleeding for 6 seconds upon critically hitting a foe. 
-Unleash a lightning strike upon critically hitting a foe.
-Your next attack will inflict 3 stacks of poison for 8 seconds after swapping to this weapon while in combat.
-Inflict bleeding, torment, and poisoned to nearby foes for 8 seconds after using an elite skill.
-Summon a rock dog while in combat.
+Example ingame tooltip texts:  
+Damage nearby foes and chill them for 2 seconds when you swap to this weapon while in combat.  
+Inflict bleeding for 6 seconds upon critically hitting a foe.   
+Unleash a lightning strike upon critically hitting a foe.  
+Your next attack will inflict 3 stacks of poison for 8 seconds after swapping to this weapon while in combat.  
+Inflict bleeding, torment, and poisoned to nearby foes for 8 seconds after using an elite skill.  
+Summon a rock dog while in combat.  
