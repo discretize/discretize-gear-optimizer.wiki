@@ -6,7 +6,7 @@ Uptime is to be used sparingly (it's not actually an accurate simulation to aver
 
 # Damage Multipliers
 
-Data: type, amount (percent), additive/multiplicative
+Data: type, amount (percent), additive/multiplicative/target/unknown
 
 idea so far:
 ```yaml
@@ -57,7 +57,7 @@ or separate them into two sections.
 
 ### Points
 
-Data: type, amount (#), converted/unconverted
+Data: type, amount (#), converted/unconverted/unknown
 
 Possible types:
 - Power
