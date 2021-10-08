@@ -1,5 +1,3 @@
-# Localizating the gear optimizer
-
 We use [gatsby-plugin-react-i18next](https://www.gatsbyjs.com/plugins/gatsby-plugin-react-i18next/) for localization. All you need to know can be found in this link. However, since I'm such a nice guy I will sum it up. 
 
 ## Finding translatable strings
