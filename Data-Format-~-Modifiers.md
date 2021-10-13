@@ -161,11 +161,37 @@ if you prefer. (YAML supports switching from indentation to braces at any depth.
 
 ## Amount Section
 
+The `amountData` object allows effects to specify that the user can change the amount of the effect in the optimizer UI. Effects will be linearly scaled up or down based on how the user-specified amount compares to the `quantityEntered` value.
+
+This can be used for stacking effects/effect-per-boon or to simulate effects with non-100% uptimes. Of course, simulating a 60% uptime of an effect as always having that effect at 60% strength is an approximation that is only accurate if a class' damage output isn't very spiky.
+
+> todo: make this true
+>
+> Attributes affected by an uptime-based modifier at less than 100% uptime will be automatically marked in the results UI as approximate.
+
+Using percentage uptimes on effects that can influence critical chance, boon/condition duration, toughness, damage reduction*, or maximum health* is not generally recommended. (Attributes with caps do not scale like this, and attributes that can be min/max filtered should be real.) This is enforced by the testModifers script. Use `disableBlacklist: true` to disable this check when it really does make sense to use it!
+
+> see src/assets/modifierdata/metadata.js for the actual blacklist
+
+*perhaps these are fine once a visual indicator is added
+
 ### label
+
+The label following the text in the textbox used to enter the amount. Should start with `%` if the user is to enter a percentage.
 
 ### default
 
+The default quantity to simulate if the user does not specify one. This is a judgement call; just try and make reasonable assumptions about the most likely setup with this trait selected.
+
 ### quantityEntered
+
+The quantity corresponding to the base modifier data you have specified.
+
+For example, might could be entered as `Power: [30, buff]` with `quantityEntered: 1`. It could, with the exact same result, be entered as `Power: [750, buff]` with `quantityEntered: 25`. Do whichever you want!
+
+### disableBlacklist (optional)
+
+This tells the testModifiers script not to warn you if you use amountData with the aforementioned values to be careful about. Don't be afraid to use this when it makes sense to, such as for Target the Weak (gain critical chance per condition on your opponent).
 
 ## Metadata
 
