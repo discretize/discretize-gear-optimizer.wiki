@@ -48,4 +48,60 @@ Each class has a section for skills and a section for each traitline's traits. N
       defaultEnabled: true
 ```
 
-(Of course you would never have all of these keys at once.)
+(Of course you would never have all of these keys at once unless Arenanet runs out of expansion ideas and decides to go nuts.)
+
+
+
+### Modifiers Section
+
+#### damage
+
+#### attributes
+
+#### conversion
+
+### Amount Section
+
+#### label
+
+#### default
+
+#### quantityEntered
+
+### Metadata
+
+#### id
+
+This string should uniquely identify the effect, as it's used throughout the codebase. Avoid special characters.
+
+#### text
+
+Usually unused (the optimizer just simulates the ingame UI using the gw2-UI library), but currently used in food items to show both regular and ascended variants.
+
+> todo: possibly deprecate or remove this
+
+#### subText (optional)
+
+Clarification text used to specify under what conditions this effect is being simulated and/or what sub-effect this is if there's more than one item for a trait.
+
+#### minor (optional, traits)
+
+Specifies if this is a minor trait (it will be displayed if its parent traitline is selected).
+
+Minor traits without subtext or amount data are assumed to be always-on; if this minor trait effect should have a checkbox, add subtext indicating what condition its effect depends on.
+
+#### gw2id (optional)
+
+Numerical GW2 id of this effect. To find this, hover your mouse over the chatcode in the box on the right side of the GW2 wiki or file search in the files in `src/utils/mapping`. Make sure your item is described in `subText` if not specifying a GW2 id to display.
+
+#### type (optional, buffs)
+
+> source: src/components/sections/buffs/Buffs.jsx
+
+`Boon`, `Skill`, `Trait`, `CommonEffect`, `Condition`, or `Text`; used to specify what kind of component to use to render buffs.
+
+(Food, utilities, runes, and sigils are always items; skills are always skills; traits are always traits. This can be changed if needed.)
+
+#### defaultEnabled (optional, traits)
+
+Specifies if this effect's checkbox should be checked when the user selects the corresponding trait for the first time. Often true. This is a judgement call; just try and make reasonable assumptions about the most likely setup with this trait selected.
