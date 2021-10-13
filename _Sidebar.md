@@ -1,11 +1,9 @@
   * [Home](./Home)
   * [How It Works and Limitations](./How-It-Works-and-Limitations)
   * [Data Format](./Data-Format)
-  * Data Format
     * [Templates and Presets](./Data-Format-~-Templates-and-Presets)
     * [Modifiers](./Data-Format-~-Modifiers)
   * [Developing](./Developing)
-  * Developing
     * [Core](./Developing-~-Core)
     * [Localization](./Developing-~-Localization)
 
