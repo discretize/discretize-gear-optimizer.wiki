@@ -102,6 +102,7 @@ If an effect has both an additive and a multiplicative component, you can specif
 ### attributes
 
 `key: [amount of points, conversion mode]`
+
 `key: percentage amount`
 
 This section contains bonuses to player stats/attributes. Some are bonuses to attribute points (usually primary/secondary attributes), others are bonuses to percentages (usually derived attributes).
@@ -136,6 +137,27 @@ For attribute point bonuses, one must specify if they have an effect on "gain X 
 Use "unknown" if you don't know if a modifier is converted (defaults to "buff" at the moment, though better guesses may come in the future).
 
 ### conversion
+
+`destination: {source 1: percentage amount 1, source 2: percentage amount 2}`
+
+This section contains "gain X based on Y" stat conversions like sharpening stones. 
+
+**Destinations:**
+- [all 9 primary attributes]
+- Outgoing Healing
+
+**Sources:**
+- [all 9 primary attributes]
+
+Note that you can just as easily write 
+
+```
+conversion:
+  destination: 
+    source 1: percentage amount 1
+    source 2: percentage amount 2
+```
+if you prefer. (YAML supports switching from indentation to braces at any depth.)
 
 ## Amount Section
 
