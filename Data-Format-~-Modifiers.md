@@ -12,7 +12,7 @@ You can run `yarn testModifiers` in a clone of the repository to run the testMod
 
 Buffs, food, utility, sigils, and runes are split into sections for organization within the user interface.
 
-Each class has a section for skills and a section for each traitline. Note that there can be more than one item per individual trait, which you should do if a trait has more than one effect which the user might want to individually enable/disable (i.e. a trait with both a flat buff and an effect when using a greatsword).
+Each class has a section for skills and a section for each traitline's traits. Note that there can be more than one item per individual trait, which you should do if a trait has more than one effect which the user might want to individually enable/disable (i.e. a trait with both a flat buff and an effect when using a greatsword).
 
 ### Example
 
