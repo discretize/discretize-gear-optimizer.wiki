@@ -101,6 +101,40 @@ If an effect has both an additive and a multiplicative component, you can specif
 
 ### attributes
 
+`key: [amount of points, conversion mode]`
+`key: percentage amount`
+
+This section contains bonuses to player stats/attributes. Some are bonuses to attribute points (usually primary/secondary attributes), others are bonuses to percentages (usually derived attributes).
+
+For attribute point bonuses, one must specify if they have an effect on "gain X based on Y" conversions like sharpening stones, information which GW2 does not display anywhere and which must be inferred from ingame testing and arithmetic.
+
+**Keys (points/conversion):**
+
+- [all 9 primary attributes]
+- Agony Resistance
+
+**Keys (percentage):**
+
+- Critical Chance
+- Maximum Health
+- Outgoing Healing
+- Condition Duration
+- Bleeding Duration
+- Burning Duration
+- Confusion Duration
+- Poison Duration
+- Torment  Duration
+- Boon Duration
+- [all 12 boons] Duration
+
+**Conversion modes:**
+
+- converted
+- buff
+- unknown
+
+Use "unknown" if you don't know if a modifier is converted (defaults to "buff" at the moment, though better guesses may come in the future).
+
 ### conversion
 
 ## Amount Section
