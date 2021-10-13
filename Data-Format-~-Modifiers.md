@@ -50,25 +50,68 @@ Each class has a section for skills and a section for each traitline's traits. N
 
 (Of course you would never have all of these keys at once unless Arenanet runs out of expansion ideas and decides to go nuts.)
 
+## Modifiers Section
 
+> should align with src/assets/modifierdata/metadata.js
 
-### Modifiers Section
+### damage
 
-#### damage
+`key: [percentage amount, stacking mode]`
 
-#### attributes
+This section contains percentage bonuses to incoming/outgoing damage. One must specify if they stack additively or multiplicatively with each other, information which GW2 does not display anywhere and which must be inferred from ingame testing and arithmetic.
 
-#### conversion
+Two 50% multiplicative modifiers combine like this: (1 + 0.50) * (1 + 0.50) = 2.25 => equivalent to one 125% modifier
 
-### Amount Section
+Two 50% multiplicative modifiers combine like this: 1 + (0.50 + 0.50) = 2.00 => equivalent to one 100% modifier
 
-#### label
+**Keys:**
 
-#### default
+- Strike Damage
+- Condition Damage
+- All Damage
+- Damage Reduction
+- Condition Damage Reduction
+- Critical Damage
+- Bleeding Damage
+- Burning Damage
+- Confusion Damage
+- Poison Damage
+- Torment Damage
 
-#### quantityEntered
+(Note that the individual conditions' stacking modes don't currently matter, as I don't know of a way to have more than one.)
 
-### Metadata
+**Percentage amounts:**
+
+These should always be percentages. (The percent character is technically meaningless; it's just there to clarify that these are percentages.)
+
+**Stacking modes:**
+
+- mult
+- add
+- target
+- unknown
+
+Use "unknown" if you don't know how a modifier stacks (defaults to "mult" at the moment, though better guesses may come in the future).
+
+Use "add" for certain damage buffs that stack additively with each other.
+
+Use "target" for damage buffs that are the result of an effect not on the player but on the target (vulnerability + exposed), which stack additively with each other separately from the other category. Yep, GW2's math is weird.
+
+If an effect has both an additive and a multiplicative component, you can specify both with e.g. `Strike Damage: [3%, add, 7%, mult]`. Yep, the syntax is kinda bad, sorry.
+
+### attributes
+
+### conversion
+
+## Amount Section
+
+### label
+
+### default
+
+### quantityEntered
+
+## Metadata
 
 #### id
 
