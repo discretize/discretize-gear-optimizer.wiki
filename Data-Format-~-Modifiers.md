@@ -183,6 +183,8 @@ Using percentage uptimes on effects that can influence critical chance, boon/con
 
 The label following the text in the textbox used to enter the amount. Should start with `%` if the user is to enter a percentage.
 
+Note that strings beginning with a % character must be quoted in YAML files.
+
 ### default
 
 The default quantity to simulate if the user does not specify one. This is a judgement call; just try and make reasonable assumptions about the most likely setup with this trait selected.
