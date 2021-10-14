@@ -20,6 +20,8 @@ For the most part, this data is currently formatted as YAML metadata containing 
 
 This file currently contains the metadata for the build templates as well as their trait, skill, and extras data.
 
+> todo: extract this out to templates.yaml and preset-extras.yaml
+
 ```yaml
       - name: CFB DPS
         id: cfb
@@ -37,3 +39,45 @@ The JSON section of these entries can be easily generated from the optimizer by 
 
 <img src="https://user-images.githubusercontent.com/8336245/137229434-baaa5c7d-3ea5-4113-9be7-0f36f9a38dae.png" width="775">
 
+## preset-buffs.yaml
+
+```yaml
+  - name: Condi
+    value: >-
+      {
+        "might": true,
+        "fury": true,
+        "protection": true,
+        "vulnerability": true,
+        "assassinsPresence": true
+      }
+```
+
+## preset-affixes.yaml
+
+> todo: figure out whether and how to further customize min boon duration (refactor?)
+
+```yaml
+  - name: Condi DPS
+    value: >-
+      {
+        "affixes": ["VIPER", "SINISTER"],
+        "optimizeFor": "Damage",
+        "minBoonDuration": 0
+      }
+```
+
+## preset-distribution.yaml
+
+> todo: remove the old "distribution" key that was used in the old optimizer
+
+```yaml
+  - name: Power Banner Warrior
+    profession: BERSERKER
+    distribution: [93, 100, 100, 100, 100]
+    value: >-
+      {
+        "values1": { "Power": 93, "Burning": 7, "Bleeding": 0, "Poisoned": 0, "Torment": 0, "Confusion": 0 },
+        "values2": { "Power": 3089, "Burning": 0.7, "Bleeding": 0, "Poisoned": 0, "Torment": 0, "Confusion": 0 }
+      }
+```
