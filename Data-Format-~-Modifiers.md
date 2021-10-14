@@ -161,9 +161,11 @@ if you prefer. (YAML supports switching from indentation to braces at any depth.
 
 ## Amount Section
 
-The `amountData` object allows effects to specify that the user can change the amount of the effect in the optimizer UI. Effects will be linearly scaled up or down based on how the user-specified amount compares to the `quantityEntered` value.
+The `amountData` object allows trait effects to specify that the user can change the amount of the effect in the optimizer UI. Effects will be linearly scaled up or down based on how the user-specified amount compares to the `quantityEntered` value.
 
 This can be used for stacking effects/effect-per-boon or to simulate effects with non-100% uptimes. Of course, simulating a 60% uptime of an effect as always having that effect at 60% strength is an approximation that is only accurate if a class' damage output isn't very spiky.
+
+amountData is currently supported only in traits (skills are definitely planned, extras... maybe, we'll see.)
 
 > todo: make this true
 >
