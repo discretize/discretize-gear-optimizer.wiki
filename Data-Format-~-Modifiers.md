@@ -6,6 +6,8 @@ You can run `yarn testModifiers` in a clone of the repository to run the testMod
 
 > todo: potentially run this automatically
 
+This format was originally proposed in [[(old)-data-format-notes]].
+
 # Format
 
 ### Organization:
